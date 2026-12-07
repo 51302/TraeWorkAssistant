@@ -33,6 +33,9 @@ Thumbs.db
 # 运行时数据（证书、账号状态等）
 data/
 
+# 本地部署配置（含 AIWORK_VAULT_KEY / AIWORK_ADMIN_TOKEN 密钥，严禁提交）
+.env
+
 # test_proxy 抓包产物（完整体另存目录）
 proxy_bodies/
 # test_proxy 系统代理崩溃自愈恢复记录
